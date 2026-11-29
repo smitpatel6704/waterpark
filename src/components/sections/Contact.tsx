@@ -2,6 +2,7 @@
 
 import { FormEvent, useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
+import CountdownTimer from "@/components/ui/CountdownTimer";
 import {
   ArrowUpRight,
   CircleAlert,
@@ -84,6 +85,8 @@ export default function Contact() {
 
       <div className="container section-shell">
         <div className="mx-auto mb-12 max-w-2xl text-center md:mb-16">
+          <CountdownTimer targetDate="2027-03-15T00:00:00" />
+
           <motion.div
             initial={{ opacity: 0, y: 12 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -151,7 +154,7 @@ export default function Contact() {
               <div className="relative my-8 min-h-52 flex-1 overflow-hidden rounded-3xl border border-white/15 bg-white/5 shadow-inner">
                 <iframe
                   title="Aquatown location map"
-                  src="https://www.google.com/maps?q=Aquatown%2C%20Survay%20392%2C%20Khatraj%20Kalol%20Rd%2C%20beside%20sherisa%2C%20canal%2C%20Kalol%2C%20Sherisa%2C%20Gujarat%20382725&z=15&output=embed"
+                  src="https://www.google.com/maps?q=23.257472,72.373778&z=16&output=embed"
                   className="absolute inset-0 h-full w-full border-0"
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
@@ -159,29 +162,41 @@ export default function Contact() {
                 />
                 <div className="pointer-events-none absolute inset-x-0 top-0 h-12 bg-gradient-to-b from-ocean-950/45 to-transparent" />
                 <div className="pointer-events-none absolute inset-x-0 bottom-0 h-12 bg-gradient-to-t from-ocean-950/35 to-transparent" />
+                <a
+                  href="https://www.google.com/maps?q=23%C2%B015%2726.9%22N+72%C2%B022%2725.6%22E"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="absolute bottom-3 right-3 z-10 inline-flex items-center gap-1.5 rounded-full bg-ocean-950/85 px-3 py-1.5 text-xs font-semibold text-white shadow-lg backdrop-blur transition hover:bg-ocean-900 hover:text-aqua-300"
+                >
+                  <MapPin className="h-3.5 w-3.5 text-aqua-400" />
+                  <span>Open in Maps</span>
+                </a>
               </div>
 
               <div>
-                <div className="mb-6 flex items-start gap-3">
-                  <span className="mt-0.5 flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-aqua-400/15 text-aqua-400">
+                <a
+                  href="https://www.google.com/maps?q=23%C2%B015%2726.9%22N+72%C2%B022%2725.6%22E"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="group mb-6 flex items-start gap-3 transition"
+                >
+                  <span className="mt-0.5 flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-aqua-400/15 text-aqua-400 transition group-hover:bg-aqua-400/25 group-hover:text-aqua-300">
                     <MapPin className="h-5 w-5" />
                   </span>
                   <div>
                     <p className="text-xs font-bold uppercase tracking-widest text-white/40">
                       Park address
                     </p>
-                    <address className="mt-1 text-sm font-semibold not-italic leading-6 text-white/85">
-                      Survay 392, Khatraj Kalol Rd,
+                    <address className="mt-1 text-sm font-semibold not-italic leading-6 text-white/85 transition group-hover:text-aqua-300">
+                      Narmada Canal, Karan Nagar,
                       <br />
-                      beside sherisa, canal,
-                      <br />
-                      Kalol, Sherisa, Gujarat 382725
+                      Kalol, Gujarat 382725
                     </address>
                   </div>
-                </div>
+                </a>
 
                 <a
-                  href="https://www.google.com/maps/search/?api=1&query=Aquatown%2C%20Survay%20392%2C%20Khatraj%20Kalol%20Rd%2C%20beside%20sherisa%2C%20canal%2C%20Kalol%2C%20Sherisa%2C%20Gujarat%20382725"
+                  href="https://www.google.com/maps?q=23%C2%B015%2726.9%22N+72%C2%B022%2725.6%22E"
                   target="_blank"
                   rel="noreferrer"
                   className="group flex w-full items-center justify-between rounded-2xl bg-white px-5 py-4 font-black text-ocean-950 shadow-lg transition hover:-translate-y-0.5 hover:bg-aqua-50"

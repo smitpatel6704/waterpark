@@ -42,6 +42,14 @@ const attractions = [
     color: "from-aqua-400 to-ocean-500",
     image: "/intro-img.png",
   },
+  {
+    title: "Takeshi Castle Maze",
+    desc: "Navigate through exciting mystery doors, twists, turns, and obstacle challenges in our ultimate jungle adventure maze.",
+    alt: "Takeshi Castle Maze adventure attraction at Aquatown water park",
+    badge: "Exclusive",
+    color: "from-amber-400 to-orange-600",
+    image: "/takeshi-castle-maze.jpg",
+  },
 ];
 
 export default function Attractions() {
@@ -116,7 +124,7 @@ export default function Attractions() {
                 alt={item.alt}
                 fill
                 sizes="(max-width: 768px) 300px, 400px"
-                className="object-cover transform-gpu transition-transform duration-700 group-hover:scale-110"
+                className="object-cover transform-gpu transition-transform duration-700 group-hover:scale-110 blur-md scale-105"
                 priority={index < 3}
               />
 
@@ -134,14 +142,14 @@ export default function Attractions() {
 
               <div className="absolute inset-0 p-4 sm:p-5 flex flex-col justify-end z-20">
                 <div className="attraction-copy transform-gpu transition-transform duration-500 ease-out">
-                  <h3 className="text-xl md:text-2xl font-black text-white mb-2 drop-shadow-md">{item.title}</h3>
-                  <p className="attraction-detail text-white/90 font-medium text-xs md:text-sm leading-relaxed mb-3 opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100 drop-shadow-md">
+                  {/* <h3 className="text-xl md:text-2xl font-black text-white mb-2 drop-shadow-md">{item.title}</h3> */}
+                  {/* <p className="attraction-detail text-white/90 font-medium text-xs md:text-sm leading-relaxed mb-3 opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100 drop-shadow-md">
                     {item.desc}
-                  </p>
+                  </p> */}
 
-                  <div className="attraction-detail flex items-center gap-2 text-white font-bold text-[10px] sm:text-xs tracking-widest uppercase opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-200">
+                  {/* <div className="attraction-detail flex items-center gap-2 text-white font-bold text-[10px] sm:text-xs tracking-widest uppercase opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-200">
                     Discover More <ArrowRight size={16} className="group-hover:translate-x-2 transition-transform" />
-                  </div>
+                  </div> */}
                 </div>
               </div>
 

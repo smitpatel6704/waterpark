@@ -59,26 +59,6 @@ export default function Hero() {
           >
             Get ready for giant inflatable obstacle courses, thrilling water slides, floating adventures, India&apos;s first Water Go-Kart experience, a dedicated kids splash zone, and unforgettable family fun — the best water park in Gujarat is coming to Kalol.
           </motion.p>
-
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.6, ease: "easeOut" }}
-            className="hero-actions flex flex-col sm:flex-row items-center gap-4 w-full sm:w-auto"
-          >
-            <a
-              href="#attractions"
-              className="w-full sm:w-auto px-6 sm:px-8 py-3.5 sm:py-4 rounded-full bg-coral-500 hover:bg-coral-600 text-white font-bold text-base sm:text-lg shadow-xl hover:shadow-coral-500/30 hover:-translate-y-1 transition-all"
-            >
-              Explore Attractions
-            </a>
-            <a
-              href="#contact"
-              className="w-full sm:w-auto px-6 sm:px-8 py-3.5 sm:py-4 rounded-full bg-white/20 hover:bg-white/30 backdrop-blur-md text-white font-bold text-base sm:text-lg shadow-xl border border-white/30 hover:-translate-y-1 transition-all"
-            >
-              Get Launch Updates
-            </a>
-          </motion.div>
         </motion.div>
       </div>
 

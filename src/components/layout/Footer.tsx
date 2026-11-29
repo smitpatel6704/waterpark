@@ -59,8 +59,45 @@ export default function Footer() {
           <div>
             <h4 className="font-bold text-lg mb-6">Contact</h4>
             <ul className="space-y-4 text-white/70 font-medium">
-              <li className="leading-relaxed">Survay 392, Khatraj Kalol Rd,<br/>beside sherisa, canal,<br/>Kalol, Sherisa, Gujarat 382725</li>
-              <li>+91 63559 18057</li>
+              <li className="leading-relaxed">
+                <a
+                  href="https://www.google.com/maps?q=23%C2%B015%2726.9%22N+72%C2%B022%2725.6%22E"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="hover:text-aqua-400 transition-colors inline-block"
+                >
+                  Narmada Canal, Karan Nagar,
+                  <br />
+                  Kalol, Gujarat 382725
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://www.google.com/maps?q=23%C2%B015%2726.9%22N+72%C2%B022%2725.6%22E"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-1.5 text-xs font-semibold text-aqua-400 hover:text-aqua-300 transition-colors"
+                >
+                  <svg
+                    className="w-3.5 h-3.5"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="2.5"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  >
+                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                  Get Directions
+                </a>
+              </li>
+              <li>
+                <a href="tel:+916355918057" className="hover:text-aqua-400 transition-colors">
+                  +91 63559 18057
+                </a>
+              </li>
               <li>
                 <a href="mailto:info@aquatown.in" className="hover:text-aqua-400 transition-colors">
                   info@aquatown.in
