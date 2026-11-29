@@ -1,32 +1,29 @@
-import Navbar from "@/components/layout/Navbar";
-import Footer from "@/components/layout/Footer";
-import Hero from "@/components/sections/Hero";
-import Intro from "@/components/sections/Intro";
-import Attractions from "@/components/sections/Attractions";
-import GoKart from "@/components/sections/GoKart";
-import Seasonal from "@/components/sections/Seasonal";
-import Safety from "@/components/sections/Safety";
-import Timeline from "@/components/sections/Timeline";
-import Contact from "@/components/sections/Contact";
-import SmoothScrollProvider from "@/components/providers/SmoothScrollProvider";
+"use client";
+
+import Rail from "@/components/teaser/Rail";
+import Chapter01Arrival from "@/components/teaser/Chapter01Arrival";
+import Chapter02Idea from "@/components/teaser/Chapter02Idea";
+import Chapter03Countdown from "@/components/teaser/Chapter03Countdown";
+import Chapter04Location from "@/components/teaser/Chapter04Location";
+import Chapter05Contact from "@/components/teaser/Chapter05Contact";
+import WaterCursorEffects from "@/components/ui/WaterCursorEffects";
 
 export default function Home() {
+  const scrollToChapter = (id: string) => {
+    document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
+  };
+
   return (
-    <SmoothScrollProvider>
-      <div className="flex flex-col min-h-screen">
-        <Navbar />
-        <main className="flex-1">
-          <Hero />
-          <Intro />
-          <Attractions />
-          <GoKart />
-          <Seasonal />
-          <Safety />
-          <Timeline />
-          <Contact />
-        </main>
-        <Footer />
-      </div>
-    </SmoothScrollProvider>
+    <div className="relative min-h-screen bg-foam text-navy selection:bg-aqua/20 selection:text-navy">
+      <WaterCursorEffects />
+      <Rail />
+      <main>
+        <Chapter01Arrival onScrollDown={() => scrollToChapter("idea")} />
+        <Chapter02Idea />
+        <Chapter03Countdown />
+        <Chapter04Location />
+        <Chapter05Contact />
+      </main>
+    </div>
   );
 }

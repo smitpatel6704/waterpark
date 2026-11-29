@@ -17,9 +17,9 @@ const inter = Inter({
 const siteUrl = "https://aquatown.in";
 const siteName = "Aquatown";
 const title =
-  "Aquatown – India's Largest Inflatable Water Adventure Park | Water Park in Gujarat";
+  "Aquatown – India's Most Unique Water Activity Destination | Water Park in Gujarat";
 const description =
-  "Aquatown is India's largest inflatable water adventure park coming soon to Kalol, Gujarat. Featuring India's first Water Go-Kart, giant inflatable obstacle courses, kids splash zone, adult water pools, Paintball Arena, Rain-Dance Area, and family-friendly entertainment. The best water park near Ahmedabad for weekend getaways and summer vacations.";
+  "Aquatown is India's most unique water activity destination coming soon to Kadi, Gujarat. Featuring thrilling water adventures, exciting attractions, and unforgettable family fun. The best water park near Ahmedabad for weekend getaways and summer vacations.";
 
 export const metadata: Metadata = {
   // ── Core ──────────────────────────────────────────────
@@ -32,18 +32,10 @@ export const metadata: Metadata = {
     "Aquatown India",
     "Water Park",
     "Adventure Water Park",
-    "Inflatable Water Park",
     "Water Adventure Park",
     "Family Water Park",
-    "Water Go Kart",
-    "Water Go Kart India",
-    "Inflatable Adventure Park",
-    "Inflatable Obstacle Course",
-    "Giant Water Slides",
-    "Kids Water Park",
-    "Kids Splash Zone",
-    "Adult Water Pool",
-    "Floating Water Park",
+    "Water Activities India",
+    "Unique Water Park",
     "Water Park in Gujarat",
     "Water Park Near Ahmedabad",
     "Best Water Park in Gujarat",
@@ -51,8 +43,6 @@ export const metadata: Metadata = {
     "Weekend Getaway Gujarat",
     "Family Picnic Gujarat",
     "Adventure Park Gujarat",
-    "India's Largest Inflatable Water Park",
-    "India's First Water Go Kart",
     "Best Summer Destination in Gujarat",
     "Aquatown Water Adventure Park",
     "Aquatown Attractions",
@@ -93,7 +83,7 @@ export const metadata: Metadata = {
         url: `${siteUrl}/og-image.png`,
         width: 1200,
         height: 630,
-        alt: "Aquatown – India's Biggest Inflatable Water Adventure Park",
+        alt: "Aquatown – India's Most Unique Water Activity Destination",
       },
     ],
   },
@@ -137,10 +127,10 @@ export const metadata: Metadata = {
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "AmusementPark",
-  name: "Aquatown – India's Largest Inflatable Water Adventure Park",
+  name: "Aquatown – India's Most Unique Water Activity Destination",
   alternateName: "Aquatown Water Park",
   description:
-    "Aquatown is India's largest inflatable water adventure park in Kalol, Gujarat. Featuring India's first Water Go-Kart, giant inflatable obstacle courses, kids splash zone, adult water pools, Paintball Arena, Rain-Dance Area, and the best family-friendly water entertainment near Ahmedabad.",
+    "Aquatown is India's most unique water activity destination in Kadi, Gujarat. Featuring thrilling water adventures, exciting attractions, and the best family-friendly water entertainment near Ahmedabad.",
   url: siteUrl,
   logo: `${siteUrl}/image.png`,
   image: `${siteUrl}/og-image.png`,
@@ -160,8 +150,8 @@ const jsonLd = {
   },
   address: {
     "@type": "PostalAddress",
-    streetAddress: "Narmada Canal, Karan Nagar",
-    addressLocality: "Kalol, Karan Nagar",
+    streetAddress: "Y Junction, Narmada Canal, Karan Nagar",
+    addressLocality: "Karan Nagar, Kadi",
     addressRegion: "Gujarat",
     postalCode: "382725",
     addressCountry: "IN",
@@ -179,14 +169,14 @@ const jsonLd = {
     "https://www.facebook.com/aquatownin",
   ],
   amenityFeature: [
-    { "@type": "LocationFeatureSpecification", name: "Adult Water Inflatable Course", value: true },
-    { "@type": "LocationFeatureSpecification", name: "Kids Inflatable Splash Zone", value: true },
+    { "@type": "LocationFeatureSpecification", name: "Water Adventure Course", value: true },
+    { "@type": "LocationFeatureSpecification", name: "Kids Splash Zone", value: true },
     { "@type": "LocationFeatureSpecification", name: "Water Go Kart – India's First", value: true },
     { "@type": "LocationFeatureSpecification", name: "Paintball Arena", value: true },
     { "@type": "LocationFeatureSpecification", name: "Takeshi Castle Maze", value: true },
     { "@type": "LocationFeatureSpecification", name: "Rain-Dance Area", value: true },
-    { "@type": "LocationFeatureSpecification", name: "Giant Inflatable Water Slides", value: true },
-    { "@type": "LocationFeatureSpecification", name: "Floating Water Park", value: true },
+    { "@type": "LocationFeatureSpecification", name: "Water Slides", value: true },
+    { "@type": "LocationFeatureSpecification", name: "Water Park", value: true },
   ],
   hasOfferCatalog: {
     "@type": "OfferCatalog",
@@ -205,9 +195,9 @@ const jsonLd = {
         "@type": "Offer",
         itemOffered: {
           "@type": "Service",
-          name: "Inflatable Water Obstacle Course",
+          name: "Water Obstacle Course",
           description:
-            "Massive floating inflatable obstacle course for adults and adventure seekers.",
+            "Massive water obstacle course for adults and adventure seekers.",
         },
       },
       {
@@ -216,7 +206,7 @@ const jsonLd = {
           "@type": "Service",
           name: "Kids Splash Zone",
           description:
-            "Safe, dedicated children's water play area with inflatable slides and splash games.",
+            "Safe, dedicated children's water play area with slides and splash games.",
         },
       },
       {
@@ -249,6 +239,16 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link
+          rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossOrigin="anonymous"
+        />
+        <link
+          rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,500;0,700;0,800;0,900;1,700;1,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+        />
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=G-HMER4ER24L"
           strategy="afterInteractive"

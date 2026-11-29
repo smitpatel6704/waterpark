@@ -143,7 +143,7 @@ export default function Contact() {
 
                 <h3 className="max-w-sm text-2xl sm:text-3xl font-black leading-tight md:text-4xl">
                   Make a splash,
-                  <span className="block text-aqua-400">find us in Kalol.</span>
+                  <span className="block text-aqua-400">find us in Kadi.</span>
                 </h3>
                 <p className="mt-4 max-w-md text-sm font-medium leading-6 text-white/60 md:text-base">
                   Easy to reach, impossible to forget. Tap below for a direct
@@ -190,7 +190,7 @@ export default function Contact() {
                     <address className="mt-1 text-sm font-semibold not-italic leading-6 text-white/85 transition group-hover:text-aqua-300">
                       Narmada Canal, Karan Nagar,
                       <br />
-                      Kalol, Gujarat 382725
+                      Kadi, Gujarat 382725
                     </address>
                   </div>
                 </a>
@@ -280,19 +280,19 @@ export default function Contact() {
                   >
                     Phone number
                   </label>
-                <input
-                  className={fieldClass}
-                  id="contact-phone"
-                  inputMode="numeric"
-                  maxLength={10}
-                  minLength={10}
-                  name="phone"
-                  pattern="[0-9]{10}"
-                  placeholder="9876543210"
-                  required
-                  title="Enter a 10-digit mobile number"
-                  type="tel"
-                />
+                  <input
+                    className={fieldClass}
+                    id="contact-phone"
+                    inputMode="numeric"
+                    maxLength={10}
+                    minLength={10}
+                    name="phone"
+                    pattern="[0-9]{10}"
+                    placeholder="9876543210"
+                    required
+                    title="Enter a 10-digit mobile number"
+                    type="tel"
+                  />
                 </div>
                 <div>
                   <label
@@ -368,49 +368,47 @@ export default function Contact() {
       <AnimatePresence>
         {(submitState === "success" || submitState === "error") && (
           <motion.div
-          initial={{ opacity: 0, y: 24, scale: 0.96 }}
-          animate={{ opacity: 1, y: 0, scale: 1 }}
-          exit={{ opacity: 0, y: 16, scale: 0.96 }}
-          role={submitState === "error" ? "alert" : "status"}
-          aria-live="polite"
-          className={`fixed left-4 right-4 top-20 z-[100] mx-auto flex max-w-md items-start gap-3 rounded-2xl border p-4 shadow-2xl backdrop-blur-xl sm:left-auto sm:right-6 sm:top-24 ${
-            submitState === "success"
-              ? "border-green-200 bg-white/95 text-green-950 shadow-green-900/15"
-              : "border-red-200 bg-white/95 text-red-950 shadow-red-900/15"
-          }`}
-        >
-          <span
-            className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-xl ${
-              submitState === "success"
-                ? "bg-green-100 text-green-600"
-                : "bg-red-100 text-red-600"
-            }`}
+            initial={{ opacity: 0, y: 24, scale: 0.96 }}
+            animate={{ opacity: 1, y: 0, scale: 1 }}
+            exit={{ opacity: 0, y: 16, scale: 0.96 }}
+            role={submitState === "error" ? "alert" : "status"}
+            aria-live="polite"
+            className={`fixed left-4 right-4 top-20 z-[100] mx-auto flex max-w-md items-start gap-3 rounded-2xl border p-4 shadow-2xl backdrop-blur-xl sm:left-auto sm:right-6 sm:top-24 ${submitState === "success"
+                ? "border-green-200 bg-white/95 text-green-950 shadow-green-900/15"
+                : "border-red-200 bg-white/95 text-red-950 shadow-red-900/15"
+              }`}
           >
-            {submitState === "success" ? (
-              <CircleCheck className="h-6 w-6" />
-            ) : (
-              <CircleAlert className="h-6 w-6" />
-            )}
-          </span>
-          <div className="min-w-0 flex-1 pt-0.5">
-            <p className="font-black">
-              {submitState === "success" ? "Message sent!" : "Unable to send"}
-            </p>
-            <p className="mt-0.5 text-sm font-medium opacity-70">
-              {submitMessage}
-            </p>
-          </div>
-          <button
-            type="button"
-            aria-label="Dismiss notification"
-            onClick={() => {
-              setSubmitState("idle");
-              setSubmitMessage("");
-            }}
-            className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg opacity-50 transition hover:bg-black/5 hover:opacity-100"
-          >
-            <X className="h-4 w-4" />
-          </button>
+            <span
+              className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-xl ${submitState === "success"
+                  ? "bg-green-100 text-green-600"
+                  : "bg-red-100 text-red-600"
+                }`}
+            >
+              {submitState === "success" ? (
+                <CircleCheck className="h-6 w-6" />
+              ) : (
+                <CircleAlert className="h-6 w-6" />
+              )}
+            </span>
+            <div className="min-w-0 flex-1 pt-0.5">
+              <p className="font-black">
+                {submitState === "success" ? "Message sent!" : "Unable to send"}
+              </p>
+              <p className="mt-0.5 text-sm font-medium opacity-70">
+                {submitMessage}
+              </p>
+            </div>
+            <button
+              type="button"
+              aria-label="Dismiss notification"
+              onClick={() => {
+                setSubmitState("idle");
+                setSubmitMessage("");
+              }}
+              className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg opacity-50 transition hover:bg-black/5 hover:opacity-100"
+            >
+              <X className="h-4 w-4" />
+            </button>
           </motion.div>
         )}
       </AnimatePresence>

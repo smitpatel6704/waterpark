@@ -1,82 +1,163 @@
 "use client";
 
-import { useRef } from "react";
-import { motion, useScroll, useTransform } from "framer-motion";
+import { useState } from "react";
+import { motion, useReducedMotion } from "framer-motion";
+import { ArrowDownRight, ArrowUpRight } from "lucide-react";
+import WaterWaveSystem from "@/components/ui/WaterWaveSystem";
+import MagneticButton from "@/components/ui/MagneticButton";
 
 export default function Hero() {
-  const containerRef = useRef<HTMLDivElement>(null);
-  const { scrollYProgress } = useScroll({
-    target: containerRef,
-    offset: ["start start", "end start"],
-  });
+  const prefersReducedMotion = Boolean(useReducedMotion());
+  const [parallax, setParallax] = useState({ x: 0, y: 0 });
 
-  const yText = useTransform(scrollYProgress, [0, 1], [0, 300]);
-  const opacity = useTransform(scrollYProgress, [0, 0.6], [1, 0]);
+  const handleMouseMove = (e: React.MouseEvent<HTMLElement>) => {
+    if (prefersReducedMotion) return;
+    setParallax({
+      x: e.clientX / window.innerWidth - 0.5,
+      y: e.clientY / window.innerHeight - 0.5,
+    });
+  };
 
   return (
-    <section id="top" ref={containerRef} aria-label="India's largest inflatable water adventure park coming soon" className="relative min-h-[42rem] h-[100svh] max-h-[68rem] w-full overflow-hidden pt-16 sm:pt-20">
-      {/* Image Background */}
-      <div 
-        className="absolute inset-0 z-0 bg-cover bg-center bg-no-repeat"
-        style={{ backgroundImage: "url('/hero-bg.png')" }}
-      >
-        <div className="absolute inset-0 bg-gradient-to-b from-ocean-950/70 via-ocean-950/30 to-ocean-950/90"></div>
-      </div>
+    <section
+      id="top"
+      onMouseMove={handleMouseMove}
+      aria-label="AquaTown – Something Unique Is Coming to the Water"
+      className="relative min-h-[46rem] lg:min-h-[100svh] w-full overflow-hidden bg-[#f4f7f8] text-[#032230] pt-24 pb-10 sm:pt-28 sm:pb-12 flex flex-col justify-between"
+    >
+      {/* Architectural Hairline Grid Lines */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 opacity-45"
+        style={{
+          backgroundImage:
+            "linear-gradient(to right, rgba(3, 34, 48, 0.06) 1px, transparent 1px)",
+          backgroundSize: "25% 100%",
+        }}
+      />
 
-      {/* Content */}
-      <div className="hero-content relative z-10 h-full flex flex-col items-center justify-center section-shell py-20 text-center">
+      <div className="container section-shell relative z-10 flex-1 flex flex-col justify-between gap-10">
+        {/* Top Metadata Hairline Strip */}
         <motion.div
-          style={{ y: yText, opacity }}
-          className="flex flex-col items-center max-w-5xl mx-auto"
+          initial={prefersReducedMotion ? false : { opacity: 0, y: -10 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6 }}
+          className="flex flex-wrap items-center justify-between gap-4 border-y border-[#032230]/15 py-3 text-[11px] font-bold uppercase tracking-[0.22em] text-[#032230]/70"
         >
-          <motion.div
-            initial={{ opacity: 0, scale: 0.8 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 0.8, ease: "easeOut" }}
-            className="hero-badge mb-4 sm:mb-6 inline-block px-3.5 py-1.5 sm:px-4 sm:py-2 rounded-full bg-white/20 backdrop-blur-md border border-white/30 text-white font-bold uppercase tracking-widest text-xs sm:text-sm shadow-xl"
-          >
-            Coming Soon
-          </motion.div>
-          
-          <motion.h1
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.2, ease: "easeOut" }}
-            className="hero-title text-[clamp(2.15rem,8.8vw,5rem)] font-black text-white leading-[1.05] mb-4 sm:mb-6 drop-shadow-[0_4px_20px_rgba(0,0,0,0.5)] tracking-tight"
-          >
-            India&apos;s Largest <br />
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-aqua-300 via-aqua-100 to-white drop-shadow-sm">
-              Inflatable Water Adventure
-            </span>
-            <br /> Park Is Coming
-          </motion.h1>
-
-          <motion.p
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.4, ease: "easeOut" }}
-            className="hero-copy text-sm sm:text-base md:text-xl text-white/90 font-medium max-w-3xl mb-6 sm:mb-10 leading-relaxed text-balance drop-shadow-[0_2px_10px_rgba(0,0,0,0.5)]"
-          >
-            Get ready for giant inflatable obstacle courses, thrilling water slides, floating adventures, India&apos;s first Water Go-Kart experience, a dedicated kids splash zone, and unforgettable family fun — the best water park in Gujarat is coming to Kalol.
-          </motion.p>
+          <span>Kadi, GUJARAT · NARMADA CANAL</span>
+          <span className="font-mono text-[#087ea4]">
+            23°15&apos;26.9&quot;N 72°22&apos;25.6&quot;E
+          </span>
+          <span className="hidden sm:inline">GRAND LAUNCH · 15 MAR 2027</span>
         </motion.div>
-      </div>
 
+        {/* Broken-Grid Editorial Display + Organic Water Portal */}
+        <div className="grid gap-10 lg:grid-cols-[1.25fr_0.75fr] lg:items-end my-auto">
+          <div>
+            <h1 className="text-[clamp(2.75rem,7.2vw,6.4rem)] font-extrabold leading-[0.94] tracking-[-0.04em] text-[#032230]">
+              <motion.span
+                initial={prefersReducedMotion ? false : { opacity: 0, y: 28 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.55, delay: 0.08 }}
+                className="block"
+              >
+                Something
+              </motion.span>
 
+              <motion.span
+                initial={prefersReducedMotion ? false : { opacity: 0, y: 28 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.55, delay: 0.18 }}
+                className="block sm:pl-[10%]"
+              >
+                <span className="text-[#087ea4]">Unique</span> Is Coming
+              </motion.span>
 
-      {/* Bottom Wave Transition */}
-      <div className="absolute bottom-0 left-0 w-full overflow-hidden leading-[0] z-20">
-        <svg
-          className="relative block w-[calc(100%+1.3px)] h-[80px] md:h-[120px] rotate-180"
-          xmlns="http://www.w3.org/2000/svg"
-          preserveAspectRatio="none"
-          viewBox="0 0 1200 120"
-        >
-          <path
-            d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z"
-            className="fill-cyan-50"
-          ></path>
-        </svg>
+              <motion.span
+                initial={prefersReducedMotion ? false : { opacity: 0, y: 28 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.55, delay: 0.28 }}
+                className="block"
+              >
+                to the Water<span className="text-[#f25430]">.</span>
+              </motion.span>
+            </h1>
+
+            <div className="mt-8 sm:mt-10 grid gap-6 sm:grid-cols-[1fr_auto] sm:items-end max-w-2xl">
+              <motion.p
+                initial={prefersReducedMotion ? false : { opacity: 0, y: 16 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.6, delay: 0.42 }}
+                className="text-base sm:text-lg text-[#032230]/75 leading-relaxed"
+              >
+                A first-of-its-kind water experience is taking shape in Gujarat.
+                Be among the first to know.
+              </motion.p>
+
+              <motion.div
+                initial={prefersReducedMotion ? false : { opacity: 0, y: 16 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.6, delay: 0.52 }}
+                className="flex items-center gap-4"
+              >
+                <MagneticButton
+                  href="#contact"
+                  className="group inline-flex items-center gap-2.5 bg-[#032230] px-6 py-4 text-sm font-bold uppercase tracking-wider text-white transition hover:bg-[#087ea4] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#087ea4]"
+                >
+                  <span>Notify Me</span>
+                  <ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                </MagneticButton>
+
+                <a
+                  href="#location"
+                  className="inline-flex items-center gap-1.5 border-b-2 border-[#032230] pb-1 text-sm font-bold uppercase tracking-wider text-[#032230] hover:border-[#087ea4] hover:text-[#087ea4] transition-colors"
+                >
+                  <span>Location</span>
+                  <ArrowDownRight className="h-4 w-4" />
+                </a>
+              </motion.div>
+            </div>
+          </div>
+
+          {/* Right Architectural Organic Water Portal */}
+          <motion.div
+            initial={prefersReducedMotion ? false : { opacity: 0, scale: 0.96 }}
+            animate={{ opacity: 1, scale: 1 }}
+            transition={{ duration: 0.8, delay: 0.3 }}
+            className="relative h-[280px] sm:h-[340px] lg:h-[430px] w-full overflow-hidden border border-[#032230]/15 bg-[#042a3b]"
+          >
+            <WaterWaveSystem parallaxX={parallax.x} parallaxY={parallax.y} />
+
+            {/* Portal Corner Stamp */}
+            <div className="relative z-10 flex h-full flex-col justify-between p-5 text-white">
+              <div className="flex items-center justify-between text-[10px] font-bold uppercase tracking-[0.24em] text-white/75">
+                <span>Live Surface</span>
+                <span className="h-2 w-2 rounded-full bg-[#2dd4bf]" />
+              </div>
+
+              <div>
+                <p className="text-[10px] font-bold uppercase tracking-[0.24em] text-[#5eead4]">
+                  Karan Nagar · Kadi
+                </p>
+                <p className="mt-1 text-lg font-extrabold tracking-tight text-white">
+                  15 March 2027
+                </p>
+              </div>
+            </div>
+          </motion.div>
+        </div>
+
+        {/* Bottom Architectural Bar */}
+        <div className="border-t border-[#032230]/15 pt-4 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs text-[#032230]/65 font-medium">
+          <span>Narmada Canal, Karan Nagar, Kadi, Gujarat 382725</span>
+          <a
+            href="#countdown"
+            className="inline-flex items-center gap-2 font-bold uppercase tracking-[0.2em] text-[#032230] hover:text-[#087ea4] transition-colors"
+          >
+            <span>Countdown</span>
+            <span>↓</span>
+          </a>
+        </div>
       </div>
     </section>
   );
