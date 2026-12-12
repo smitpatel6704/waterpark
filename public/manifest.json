@@ -1,11 +1,11 @@
 {
-  "name": "Aquatown – India's Ultimate Inflatable Water Adventure Park",
-  "short_name": "Aquatown",
-  "description": "India's biggest inflatable water adventure park coming soon to Kadi, Gujarat.",
+  "name": "Aqua Town — India's First Inflatable Water Adventure Park",
+  "short_name": "Aqua Town",
+  "description": "Giant floating obstacle courses, slides and a kids splash zone at Narmada Canal, Karan Nagar, Gujarat — launching 15 March 2027.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#ffffff",
-  "theme_color": "#0891b2",
+  "background_color": "#023047",
+  "theme_color": "#0082ba",
   "icons": [
     {
       "src": "/icon-192.png",

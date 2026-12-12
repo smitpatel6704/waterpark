@@ -7,8 +7,8 @@ export function useCountdown() {
 
   useEffect(() => {
     setNow(Date.now());
-    const id = setInterval(() => setNow(Date.now()), 1000);
-    return () => clearInterval(id);
+    const id = window.setInterval(() => setNow(Date.now()), 1000);
+    return () => window.clearInterval(id);
   }, []);
 
   const diff = now === null ? 0 : Math.max(0, LAUNCH - now);
@@ -16,7 +16,7 @@ export function useCountdown() {
 
   return {
     ready: now !== null,
-    days: String(Math.floor(diff / 86400000)).padStart(3, "0"),
+    days: pad(Math.floor(diff / 86400000)),
     hours: pad(Math.floor(diff / 3600000) % 24),
     minutes: pad(Math.floor(diff / 60000) % 60),
     seconds: pad(Math.floor(diff / 1000) % 60),

@@ -1,0 +1,7 @@
+- [x] Drone zoom intro from canal into park
+- [x] Red covers over each activity
+- [x] Clean first aerial image: remove map labels and pins, hide destination under one big red cover
+- [x] Draw the reference access path on the first landscape, starting at the Y-junction
+- [x] Add a 3D-style walking man driven by scroll, then verify the complete landing page
+- [x] Replace the opening image with the supplied park layout and trace the new canal-road reference
+- [x] Increase destination zoom and make legs move only with scroll; verify idle and arrival on desktop and mobile
