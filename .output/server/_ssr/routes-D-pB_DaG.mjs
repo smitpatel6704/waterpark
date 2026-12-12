@@ -9,7 +9,7 @@ import { n as useLenis, t as ReactLenis } from "../_libs/lenis.mjs";
 import { a as Lightbulb, i as Plane, n as Search, o as HardHat, r as Rocket, s as Check, t as Sparkles } from "../_libs/lucide-react.mjs";
 import { n as gsapWithCSS, t as ScrollTrigger } from "../_libs/gsap.mjs";
 import { t as clone } from "../_libs/three.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/routes-BH4G1HsR.js
+//#region node_modules/.nitro/vite/services/ssr/assets/routes-D-pB_DaG.js
 init_performance();
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_runtime = require_jsx_runtime();
@@ -887,7 +887,7 @@ function journeyMapFocus(progress, point) {
 		lat: point.lat + (JOURNEY_PARK_CENTER[1] - point.lat) * blend
 	};
 }
-var WALKER_SOLE_PIXEL_Y = 110;
+var WALKER_SOLE_PIXEL_Y = 107;
 var FOOT_BONE_NAMES = [
 	"LeftFoot",
 	"LeftToeBase",
@@ -1041,6 +1041,7 @@ function WalkerR3FCanvas({ stateRef }) {
 		className: `h-full w-full transition-opacity duration-300 ${modelReady ? "opacity-100" : "opacity-0"}`,
 		children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(Canvas, {
 			dpr: [1, 2],
+			resize: { offsetSize: true },
 			gl: {
 				alpha: true,
 				antialias: true,

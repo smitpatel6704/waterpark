@@ -14,7 +14,7 @@ import { groundWalkerToTargetFootY } from "./journey-motion";
 
 export const WALKER_CANVAS_SIZE = 120;
 export const WALKER_FOOT_Y = 105;
-const WALKER_SOLE_PIXEL_Y = WALKER_FOOT_Y + 5;
+const WALKER_SOLE_PIXEL_Y = WALKER_FOOT_Y + 2;
 const FOOT_BONE_NAMES = [
   "LeftFoot",
   "LeftToeBase",
@@ -266,6 +266,7 @@ export function WalkerR3FCanvas({
     >
       <Canvas
         dpr={[1, 2]}
+        resize={{ offsetSize: true }}
         gl={{
           alpha: true,
           antialias: true,
