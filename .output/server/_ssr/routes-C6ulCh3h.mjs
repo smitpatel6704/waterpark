@@ -9,7 +9,7 @@ import { n as useLenis, t as ReactLenis } from "../_libs/lenis.mjs";
 import { a as Lightbulb, i as Plane, n as Search, o as HardHat, r as Rocket, s as Check, t as Sparkles } from "../_libs/lucide-react.mjs";
 import { n as gsapWithCSS, t as ScrollTrigger } from "../_libs/gsap.mjs";
 import { t as clone } from "../_libs/three.mjs";
-//#region node_modules/.nitro/vite/services/ssr/assets/routes-D-pB_DaG.js
+//#region node_modules/.nitro/vite/services/ssr/assets/routes-C6ulCh3h.js
 init_performance();
 var import_react = /* @__PURE__ */ __toESM(require_react());
 var import_jsx_runtime = require_jsx_runtime();
@@ -1212,7 +1212,8 @@ function ScrollJourney() {
 				destMarkerRef.current.style.opacity = `${latestReveal}`;
 			}
 			const walkerPx = map.project([latestGeo.lng, latestGeo.lat]);
-			const screenScale = (window.innerWidth < 768 ? .68 : .84) + latestWalk * .08;
+			const isMobile = window.innerWidth < 768;
+			const screenScale = (isMobile ? .56 : .84) + latestWalk * (isMobile ? .06 : .08);
 			positionWalkerWrapper(walkerPx.x, walkerPx.y, screenScale);
 			walkerStateRef.current.targetYaw = Math.atan2(latestTangent.tangentLng * scrollDir, Math.max(.32, -latestTangent.tangentLat * scrollDir * .45));
 		};
@@ -1261,7 +1262,8 @@ function ScrollJourney() {
 			const scaleToScreen = window.innerWidth / cameraWidth;
 			const walkerX = (point.x - left) * scaleToScreen;
 			const walkerY = (point.y - top) * scaleToScreen;
-			const walkerScreenScale = Math.min(.96, Math.max(.68, journeyWalkerScale(height, imageHeight, walk) * scaleToScreen * 1.3));
+			const isMobile = window.innerWidth < 768;
+			const walkerScreenScale = Math.min(isMobile ? .64 : .96, Math.max(isMobile ? .56 : .68, journeyWalkerScale(height, imageHeight, walk) * scaleToScreen * 1.3));
 			positionWalkerWrapper(walkerX, walkerY, walkerScreenScale);
 			walkerStateRef.current.targetYaw = Math.atan2(direction * scrollDir, .55);
 		};

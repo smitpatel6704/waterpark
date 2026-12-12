@@ -152,8 +152,9 @@ export function ScrollJourney() {
       }
 
       const walkerPx = map.project([latestGeo.lng, latestGeo.lat]);
-      const baseSize = window.innerWidth < 768 ? 0.68 : 0.84;
-      const screenScale = baseSize + latestWalk * 0.08;
+      const isMobile = window.innerWidth < 768;
+      const baseSize = isMobile ? 0.56 : 0.84;
+      const screenScale = baseSize + latestWalk * (isMobile ? 0.06 : 0.08);
       positionWalkerWrapper(walkerPx.x, walkerPx.y, screenScale);
       walkerStateRef.current.targetYaw = Math.atan2(
         latestTangent.tangentLng * scrollDir,
@@ -221,9 +222,13 @@ export function ScrollJourney() {
       const scaleToScreen = window.innerWidth / cameraWidth;
       const walkerX = (point.x - left) * scaleToScreen;
       const walkerY = (point.y - top) * scaleToScreen;
+      const isMobile = window.innerWidth < 768;
       const walkerScreenScale = Math.min(
-        0.96,
-        Math.max(0.68, journeyWalkerScale(height, imageHeight, walk) * scaleToScreen * 1.3),
+        isMobile ? 0.64 : 0.96,
+        Math.max(
+          isMobile ? 0.56 : 0.68,
+          journeyWalkerScale(height, imageHeight, walk) * scaleToScreen * 1.3,
+        ),
       );
       positionWalkerWrapper(walkerX, walkerY, walkerScreenScale);
       walkerStateRef.current.targetYaw = Math.atan2(direction * scrollDir, 0.55);
