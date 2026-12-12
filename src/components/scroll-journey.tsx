@@ -634,7 +634,7 @@ export function ScrollJourney() {
             <div className="[@media(min-aspect-ratio:1/1)]:max-w-[44%]">
               <SectionBadge>You&apos;ve arrived</SectionBadge>
               <h2 className="mt-3 font-display text-[clamp(2rem,4.5vw,3.5rem)] leading-tight text-primary-foreground">
-                Welcome to Aquatown.
+                Welcome to <span className="text-sun">Aquatown.</span>
               </h2>
               <p className="mt-4 max-w-lg text-primary-foreground/80">
                 Right beside the Narmada Canal in Gujarat. Keep scrolling to explore our journey and

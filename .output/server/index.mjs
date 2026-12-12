@@ -16,164 +16,164 @@ globalThis.__nitro_vite_envs__ = services;
 //#endregion
 //#region #nitro/virtual/public-assets-data
 var public_assets_data_default = {
-	"/icon-512.png": {
-		"type": "image/png",
-		"etag": "\"b9d2-mq7F5vnP8ykRpTQRXD8j/ewPpU0\"",
-		"mtime": "2026-12-12T08:10:23.355Z",
-		"size": 47570,
-		"path": "../public/icon-512.png"
+	"/favicon.ico": {
+		"type": "image/vnd.microsoft.icon",
+		"etag": "\"4f95-3RXc3p2mhEAs1WBwaIvE0Y0uu0Y\"",
+		"mtime": "2026-12-12T08:23:19.536Z",
+		"size": 20373,
+		"path": "../public/favicon.ico"
 	},
 	"/icon-192.png": {
 		"type": "image/png",
 		"etag": "\"377b-wxhm4RY9DQWTmJAMRJsxdhtgQ30\"",
-		"mtime": "2026-12-12T08:10:23.354Z",
+		"mtime": "2026-12-12T08:23:19.535Z",
 		"size": 14203,
 		"path": "../public/icon-192.png"
+	},
+	"/icon-512.png": {
+		"type": "image/png",
+		"etag": "\"b9d2-mq7F5vnP8ykRpTQRXD8j/ewPpU0\"",
+		"mtime": "2026-12-12T08:23:19.534Z",
+		"size": 47570,
+		"path": "../public/icon-512.png"
 	},
 	"/manifest.json": {
 		"type": "application/json",
 		"etag": "\"23b-zdmL2mHokL+lgzKxyUiaxYrWKps\"",
-		"mtime": "2026-12-12T08:10:23.354Z",
+		"mtime": "2026-12-12T08:23:19.536Z",
 		"size": 571,
 		"path": "../public/manifest.json"
 	},
 	"/robots.txt": {
 		"type": "text/plain; charset=utf-8",
 		"etag": "\"e4-ad5I7S0FVa1LN7NHbfGzCUR/mrA\"",
-		"mtime": "2026-12-12T08:10:23.357Z",
+		"mtime": "2026-12-12T08:23:19.536Z",
 		"size": 228,
 		"path": "../public/robots.txt"
-	},
-	"/og-image.png": {
-		"type": "image/png",
-		"etag": "\"d8fa-kh1OfHR7UTGmqiHvWiAosfcE1iY\"",
-		"mtime": "2026-12-12T08:10:23.357Z",
-		"size": 55546,
-		"path": "../public/og-image.png"
 	},
 	"/sitemap.xml": {
 		"type": "application/xml",
 		"etag": "\"28a-Nz+EsWpbUFX/sFKv5s3BcxRMiPo\"",
-		"mtime": "2026-12-12T08:10:23.357Z",
+		"mtime": "2026-12-12T08:23:19.573Z",
 		"size": 650,
 		"path": "../public/sitemap.xml"
 	},
-	"/favicon.ico": {
-		"type": "image/vnd.microsoft.icon",
-		"etag": "\"4f95-3RXc3p2mhEAs1WBwaIvE0Y0uu0Y\"",
-		"mtime": "2026-12-12T08:10:23.353Z",
-		"size": 20373,
-		"path": "../public/favicon.ico"
+	"/og-image.png": {
+		"type": "image/png",
+		"etag": "\"d8fa-kh1OfHR7UTGmqiHvWiAosfcE1iY\"",
+		"mtime": "2026-12-12T08:23:19.539Z",
+		"size": 55546,
+		"path": "../public/og-image.png"
 	},
-	"/assets/index-Do1zQJ2O.js": {
-		"type": "text/javascript; charset=utf-8",
-		"etag": "\"5d13a-y7CtzondqU3fItIk6KWAEAbdNTw\"",
-		"mtime": "2026-12-12T08:10:23.199Z",
-		"size": 381242,
-		"path": "../public/assets/index-Do1zQJ2O.js"
+	"/models/idle.glb": {
+		"type": "model/gltf-binary",
+		"etag": "\"28f5c-0P6bfA9SUjiWTuL2HkfC+XSKNlM\"",
+		"mtime": "2026-12-12T08:23:19.539Z",
+		"size": 167772,
+		"path": "../public/models/idle.glb"
 	},
 	"/assets/aquatown_logo-D1ngla0A.png": {
 		"type": "image/png",
 		"etag": "\"1838e-ASbu6yUODHwVNHzrbLv9onTg/Io\"",
-		"mtime": "2026-12-12T08:10:23.200Z",
+		"mtime": "2026-12-12T08:23:19.333Z",
 		"size": 99214,
 		"path": "../public/assets/aquatown_logo-D1ngla0A.png"
 	},
 	"/models/walk.glb": {
 		"type": "model/gltf-binary",
 		"etag": "\"1188c-0xV3fiOFxkR4uSQECF49zBbo8Nk\"",
-		"mtime": "2026-12-12T08:10:23.354Z",
+		"mtime": "2026-12-12T08:23:19.535Z",
 		"size": 71820,
 		"path": "../public/models/walk.glb"
 	},
-	"/models/idle.glb": {
-		"type": "model/gltf-binary",
-		"etag": "\"28f5c-0P6bfA9SUjiWTuL2HkfC+XSKNlM\"",
-		"mtime": "2026-12-12T08:10:23.354Z",
-		"size": 167772,
-		"path": "../public/models/idle.glb"
+	"/assets/index-CaUlIoyS.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"5d13a-aYWQzLjn2jFU/AorPbyk3JV8XHY\"",
+		"mtime": "2026-12-12T08:23:19.281Z",
+		"size": 381242,
+		"path": "../public/assets/index-CaUlIoyS.js"
 	},
 	"/assets/rolldown-runtime-hePW80VL.js": {
 		"type": "text/javascript; charset=utf-8",
 		"etag": "\"2cc-fA8td6k29UVF6JoPfhOPkceTK1M\"",
-		"mtime": "2026-12-12T08:10:23.200Z",
+		"mtime": "2026-12-12T08:23:19.307Z",
 		"size": 716,
 		"path": "../public/assets/rolldown-runtime-hePW80VL.js"
 	},
 	"/timeline-dubai.png": {
 		"type": "image/png",
 		"etag": "\"e2580-QO7usLfFNjIo3qxAkNQwI+YEUGo\"",
-		"mtime": "2026-12-12T08:10:23.361Z",
+		"mtime": "2026-12-12T08:23:19.571Z",
 		"size": 927104,
 		"path": "../public/timeline-dubai.png"
-	},
-	"/timeline-vision.png": {
-		"type": "image/png",
-		"etag": "\"e8c12-I823WsWc69L2lcABhlks13a7U+8\"",
-		"mtime": "2026-12-12T08:10:23.366Z",
-		"size": 953362,
-		"path": "../public/timeline-vision.png"
-	},
-	"/timeline-research.png": {
-		"type": "image/png",
-		"etag": "\"d8af6-urYPki4Hqmg9ZTy6WXELfF62pgE\"",
-		"mtime": "2026-12-12T08:10:23.367Z",
-		"size": 887542,
-		"path": "../public/timeline-research.png"
 	},
 	"/assets/styles-C6dXZGjA.css": {
 		"type": "text/css; charset=utf-8",
 		"etag": "\"3a1f1-14XL0t/A8DrA0CEbqZkKgf+6xCQ\"",
-		"mtime": "2026-12-12T08:10:23.201Z",
+		"mtime": "2026-12-12T08:23:19.334Z",
 		"size": 238065,
 		"path": "../public/assets/styles-C6dXZGjA.css"
-	},
-	"/assets/maptiler-sdk-BOxESDqt.js": {
-		"type": "text/javascript; charset=utf-8",
-		"etag": "\"1670fe-v3P2BAaJ5ZRvDUHIGfr8jqQFwXQ\"",
-		"mtime": "2026-12-12T08:10:23.200Z",
-		"size": 1470718,
-		"path": "../public/assets/maptiler-sdk-BOxESDqt.js"
-	},
-	"/timeline-opening.png": {
-		"type": "image/png",
-		"etag": "\"135ba5-vc3jdM0TNVFW/lUVeH+x3fcKt4Q\"",
-		"mtime": "2026-12-12T08:10:23.368Z",
-		"size": 1268645,
-		"path": "../public/timeline-opening.png"
-	},
-	"/timeline-future.png": {
-		"type": "image/png",
-		"etag": "\"10c511-l7XHm9ZLUkQpX0lhP48rQGjNDig\"",
-		"mtime": "2026-12-12T08:10:23.360Z",
-		"size": 1099025,
-		"path": "../public/timeline-future.png"
 	},
 	"/timeline-construction.png": {
 		"type": "image/png",
 		"etag": "\"f79a9-AXARMHJjC/fAIhUsRL0q/1GqI88\"",
-		"mtime": "2026-12-12T08:10:23.360Z",
+		"mtime": "2026-12-12T08:23:19.585Z",
 		"size": 1014185,
 		"path": "../public/timeline-construction.png"
 	},
-	"/assets/routes-D2IQWXBL.js": {
+	"/timeline-research.png": {
+		"type": "image/png",
+		"etag": "\"d8af6-urYPki4Hqmg9ZTy6WXELfF62pgE\"",
+		"mtime": "2026-12-12T08:23:19.623Z",
+		"size": 887542,
+		"path": "../public/timeline-research.png"
+	},
+	"/timeline-vision.png": {
+		"type": "image/png",
+		"etag": "\"e8c12-I823WsWc69L2lcABhlks13a7U+8\"",
+		"mtime": "2026-12-12T08:23:19.624Z",
+		"size": 953362,
+		"path": "../public/timeline-vision.png"
+	},
+	"/timeline-future.png": {
+		"type": "image/png",
+		"etag": "\"10c511-l7XHm9ZLUkQpX0lhP48rQGjNDig\"",
+		"mtime": "2026-12-12T08:23:19.588Z",
+		"size": 1099025,
+		"path": "../public/timeline-future.png"
+	},
+	"/timeline-opening.png": {
+		"type": "image/png",
+		"etag": "\"135ba5-vc3jdM0TNVFW/lUVeH+x3fcKt4Q\"",
+		"mtime": "2026-12-12T08:23:19.626Z",
+		"size": 1268645,
+		"path": "../public/timeline-opening.png"
+	},
+	"/assets/maptiler-sdk-BOxESDqt.js": {
 		"type": "text/javascript; charset=utf-8",
-		"etag": "\"1451bf-GH/I0YlSdGITNtaxNTdTo0O0c/U\"",
-		"mtime": "2026-12-12T08:10:23.200Z",
-		"size": 1331647,
-		"path": "../public/assets/routes-D2IQWXBL.js"
+		"etag": "\"1670fe-v3P2BAaJ5ZRvDUHIGfr8jqQFwXQ\"",
+		"mtime": "2026-12-12T08:23:19.305Z",
+		"size": 1470718,
+		"path": "../public/assets/maptiler-sdk-BOxESDqt.js"
 	},
 	"/models/walker.glb": {
 		"type": "model/gltf-binary",
 		"etag": "\"147eb0-Rr1LiNYYH9eToVuZ2edZlfJRz3U\"",
-		"mtime": "2026-12-12T08:10:23.359Z",
+		"mtime": "2026-12-12T08:23:19.591Z",
 		"size": 1343152,
 		"path": "../public/models/walker.glb"
+	},
+	"/assets/routes-BRgr2r_C.js": {
+		"type": "text/javascript; charset=utf-8",
+		"etag": "\"1451f7-Ndi7spW0R6My6odKL5xP77iwduU\"",
+		"mtime": "2026-12-12T08:23:19.319Z",
+		"size": 1331703,
+		"path": "../public/assets/routes-BRgr2r_C.js"
 	},
 	"/assets/aqua_town_park_overlay-CKE7hlR7.png": {
 		"type": "image/png",
 		"etag": "\"1e887c-cg1aS0emwdJqnYh+CCAs1arYkqM\"",
-		"mtime": "2026-12-12T08:10:23.200Z",
+		"mtime": "2026-12-12T08:23:19.332Z",
 		"size": 2001020,
 		"path": "../public/assets/aqua_town_park_overlay-CKE7hlR7.png"
 	}
